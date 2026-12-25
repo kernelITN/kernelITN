@@ -1,5 +1,5 @@
 {
- "key": "dff40116",
+ "key": "d66ac197",
  "stars": 0,
  "contributions": 21,
  "repos": 7,
@@ -104,9 +104,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
